@@ -23,4 +23,4 @@ The Intermediate Results Viewer supports only the following:
 
 * Full logs from the OntoSem Analyzer's Level 2 Logging
 
-If any of the above fails to work, please report it by commenting on the issue [Failing Input Data #6](../issues/6) and include the problem data.
+If any of the above fails to work, please report it by commenting on the issue [Failing Input Data #6](../issues/6) and include the problem data along with the error it produces.
