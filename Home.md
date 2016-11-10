@@ -3,6 +3,7 @@ A Node.js server that can receive TMR objects or analysis logs from the OntoSem 
 
 ###Navigation
 * [[Getting Started]]
+* [[How It Works]]
 * [[Index]]
 * [[TMR Viewer]]
 * [[Intermediate Results Viewer]]
