@@ -1,3 +1,4 @@
+###Requirements
 You must first install Node.js and its package manager, npm. You should install Git as well to easily keep up to date with the latest version of the code.
 
 ###Installation
