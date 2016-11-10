@@ -1,0 +1,18 @@
+# Overview
+The intermediate results viewer is used to visualize the entire debug log from the ontosem analyzer (specifics on the types of accepted input can be found on the [index](https://github.com/ethanbond/ontosem/wiki/Index) page). The log is broken up into sections corresponding to the sentences being parsed. Each section will include information about the sentence's tokens, the dependencies, and the word sense selection process. The tokens within each sentence are color-coded to easily parse which senses and dependencies correspond to them.
+
+# Controls
+## Hide/Show Toggle Buttons
+Each sentence will have a button on top left of its section labelled either "HIDE" or "SHOW" depending on its current state. Clicking the hide button will collapse the sentence section to only show the sentence tokens and the control buttons. Clicking the show button will reverse this process and uncollapse the sentence. Additionally, the page header has a button on the far left labelled "HIDE ALL" or "SHOW ALL" which will collapse or uncollapse all of the sentences on the page respectively. 
+## Raw/Parse Toggle Buttons
+Each sentence will also have a button labelled "SHOW RAW" or "SHOW PARSE" which will toggle between showing the default parse view with the tables and the raw view which shows the full raw log output for the sentence. 
+
+# Components
+## Sentence Header
+The first thing in each sentence section is the text of the sentence itself with each of its tokens color-coded.
+## Dependency Table
+Below the header is a table displaying the dependencies between the tokens in the sentence. Each row of the table corresponds to a single dependency. The first column contains the type of dependency (e.g. SUBJECT, ADJ, or ROOT). The second and third columns correspond to the index and text of the first token in the dependency. The fourth and fifth columns serve the same role for the second token in the dependency. Rows that correspond to dependencies that were used for sense selection will have a light grey background. If a row has a dark grey background it means that the dependency was not used at all during sense selection process. If a row has low opacity (the text should be lighter and harder to see) it means that during the parse process the dependency was replaced by a new dependency. 
+## Word Sense Tables
+Each word that goes through sense selection will have a table that shows how each possible sense that the analyzer found for it either matched or failed to match. At the top of the table is the token that senses are being selected for. The next row contains headers for each of the table's columns. The first column indicates the name of the sense that is trying to be matched. The next set of columns is labelled "Matches" and contains a column for each dependency processed for the word. The last column is labelled "Results" and contains the final status of the sense as either successful or not. If the match is successful this cell should have a green background and contain the message "Successfully matched", otherwise the cell will have a red background and contain the reason(s) that the analyzer did not select this sense.
+## Raw View
+In the raw view the dependency and sense selection tables will be replaced by a code block with syntax highlighting that shows the raw text of the sentence's debug logging. The TMRs will stand out in the block by having a white background.
