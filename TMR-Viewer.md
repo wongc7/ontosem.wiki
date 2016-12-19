@@ -4,7 +4,7 @@ The TMR Viewer allows users to render and view annotated TMRs as styled DOM elem
 ![TMR Viewer Example](http://i.imgur.com/gwbhSvn.png)
 
 ### TMR Layout
-Within the header of each TMR is the phrase index, TMR index, and the phrase itself. Each TMR occupies its own section, even if it comes from the same phrase as another TMR. This was the best solution since entities may differ between different interpretations. Each word occupies its own span element, which is used to bind different entities and colors where applicable. Phrase parsing is performed within `tmr.js`, where word and sentence boundaries are determined using punctuation and spaces. Along the right are additional controls ([see below](#Controls)).
+Within the header of each TMR is the phrase index, TMR index, and the phrase itself. Each TMR occupies its own section, even if it comes from the same phrase as another TMR. This was the best solution since entities may differ between different interpretations. Each word occupies its own span element, which is used to bind different entities and colors where applicable. Phrase parsing is performed within `tmr.js`, where word and sentence boundaries are determined using punctuation and spaces. Along the right are additional controls ([see below](#controls)).
 
 Below the header are frames for each entity within the TMR. Each entity is headed by its unique identifier and can be highlighted alongside references to it in other frames, and the token from which it originated. This was used to assist users in tracking relations between entities and tracing them to their original words.
 
@@ -13,7 +13,7 @@ Below the header in each entity frame lie the attributes of that entity. Attribu
 ### Controls
 At the top you can see the fixed toolbar. You can toggle _Optional Attributes_ (shown in a lighter grey font color) and _Auxiliary Attributes_ (shown in the same grey, and in italics). _HIDE/SHOW ALL_ will either collapse all TMRs into a minimized sentence-only view if any are visible, or expand all TMRs if all are already collapsed.
 
-The _HIDE/SHOW_ button besides each TMR will toggle the collapsed/expanded view for that TMR. The _GOLD_ button will open a new window for the Gold TMR submission form. ([See below](#Gold TMR Submission) for additional details.)
+The _HIDE/SHOW_ button besides each TMR will toggle the collapsed/expanded view for that TMR. The _GOLD_ button will open a new window for the Gold TMR submission form. ([See below](#gold-tmr-submission) for additional details.)
 
 Hovering over the header for an entity (e.g. _PHYSICAL-EXAM-1_) or its corresponding token (in this case, _gave_) will highlight that entity in a unique color, shared among all references to that entity within the TMR. Clicking any such element will keep the entity highlighted until clicked again. Multiple entities can be highlighted at once. If a token corresponds to multiple entities, the token will be appended with asterisks and each asterisk will correspond to one entity.
 
